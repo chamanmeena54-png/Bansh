@@ -14,7 +14,7 @@ import android.webkit.WebViewClient;
 public class MainActivity extends Activity {
 
     private WebView webView;
-    private final String targetTelegram = "https://t.me/+SDQNy0c8-p1iNDBl";
+    private final String targetTelegram = "https://t.me/PWappmod";
     private long installTime = 0;
 
     @Override
@@ -80,7 +80,7 @@ public class MainActivity extends Activity {
             }
         });
 
-        webView.loadUrl("https://pwthor.live/study");
+        webView.loadUrl("https://pwthor.live/study/batches/6666dd559431bd0018d457b9");
     }
 
     @Override
